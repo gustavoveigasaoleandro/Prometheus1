@@ -1,0 +1,56 @@
+# Compilação
+target/
+build/
+out/
+
+# Logs
+*.log
+
+# Arquivos temporários do sistema
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Arquivos de configuração sensíveis
+application-*.yml
+application-*.yaml
+application-*.properties
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Maven
+.mvn/
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Arquivos de teste
+*.class
+*.hprof
+
+# Cache
+.cache/
+
+# Maven multi-module
+**/target/
+**/build/
+**/out/
+
+# Artefatos gerados
+*.jar
+*.war
+*.ear
+
+# Eclipse
+.classpath
+.project
+.settings/
